@@ -14,19 +14,28 @@ export const viewport = {
   initialScale: 1,
 };
 
-// Saved theme ko hydration se pehle apply karta hai (flash avoid karne ke liye)
 const themeInitScript = `
-try {
-  var t = localStorage.getItem("theme") === "light" ? "light" : "dark";
-  document.documentElement.setAttribute("data-theme", t);
-} catch (e) {}
+(function () {
+  try {
+    var theme = localStorage.getItem("theme");
+    if (theme !== "light" && theme !== "dark") {
+      theme = "dark";
+    }
+    document.documentElement.setAttribute("data-theme", theme);
+  } catch (error) {
+    document.documentElement.setAttribute("data-theme", "dark");
+  }
+})();
 `;
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" data-theme="dark" suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <script
+          id="theme-init"
+          dangerouslySetInnerHTML={{ __html: themeInitScript }}
+        />
       </head>
       <body suppressHydrationWarning>{children}</body>
     </html>

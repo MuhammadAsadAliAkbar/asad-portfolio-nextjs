@@ -1,9 +1,9 @@
-import PortfolioDashboard from "../../components/PortfolioDashboard";
+import DashboardClient from "../../components/DashboardClient";
 
 export const metadata = {
   title: "Dashboard | Asad Ali",
 };
 
 export default function DashboardPage() {
-  return <PortfolioDashboard />;
+  return <DashboardClient />;
 }

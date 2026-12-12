@@ -16,6 +16,8 @@ const blues = "/assets/blues.png";
 const noq = "/assets/noq.png";
 const myusta = "/assets/myusta.png";
 const fitflex = "/assets/fitflex.png";
+const bitswits = "/assets/bitswits.png"
+const viznode = "/assets/viznode.png"
 
 const ITEMS_PER_PAGE = 6;
 
@@ -231,7 +233,45 @@ const projects = [
     icon: "💪",
     image: fitflex,
   },
+
+  {
+    id: 16,
+    title: "BitsWits",
+    type: "Software Development Company",
+    description:
+      "A technology-driven software development company delivering innovative digital solutions, including custom web applications, mobile apps, enterprise software, AI-powered solutions, and scalable business platforms.",
+    category: "Web Platforms",
+    color: "blue",
+    features: [
+      "Mobile App Development",
+      "Custom Software Solutions",
+      "AI & Blockchain Solutions"
+    ],
+    link: "https://www.bitswits.co/",
+    icon: "🔥",
+    image: bitswits,
+  },
+
+  {
+    id: 17,
+    title: "Viznode",
+    type: "Software Development Company",
+    description:
+      "A technology-driven software development company delivering innovative digital solutions, including custom web applications, mobile apps, enterprise software, AI-powered solutions, and scalable business platforms.",
+    category: "Web Platforms",
+    color: "blue",
+    features: [
+      "Mobile App Development",
+      "Custom Software Solutions",
+      "AI & Blockchain Solutions"
+    ],
+    link: "https://viznode.com/",
+    icon: "🔥",
+    image: viznode,
+  },
 ];
+
+
 
 const categories = [
   "All Projects",

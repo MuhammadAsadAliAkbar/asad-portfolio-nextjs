@@ -627,44 +627,46 @@ function Footers() {
 
         {isLoggedIn &&
           !isAdmin && (
-            <motion.button
-              type="button"
-              className="premium-float-btn premium-message"
-              aria-label="Open Message Chat"
-              title="Message Chat"
-              onClick={openMessage}
-              whileHover={{
-                scale: 1.1,
-                y: -5,
-              }}
-              whileTap={{
-                scale: 0.94,
-              }}
-            >
+            // <motion.button
+            //   type="button"
+            //   className="premium-float-btn premium-message"
+            //   aria-label="Open Message Chat"
+            //   title="Message Chat"
+            //   onClick={openMessage}
+            //   whileHover={{
+            //     scale: 1.1,
+            //     y: -5,
+            //   }}
+            //   whileTap={{
+            //     scale: 0.94,
+            //   }}
+            // >
 
-              <span className="premium-btn-glow"></span>
+            //   <span className="premium-btn-glow"></span>
 
-              <span className="message-pulse-ring"></span>
+            //   <span className="message-pulse-ring"></span>
 
-              <span className="premium-btn-inner">
-                <i className="fas fa-comment-dots"></i>
-              </span>
+            //   <span className="premium-btn-inner">
+            //     <i className="fas fa-comment-dots"></i>
+            //   </span>
 
-              <span className="message-notification-dot"></span>
+            //   <span className="message-notification-dot"></span>
 
-              <span className="premium-float-tooltip">
+            //   <span className="premium-float-tooltip">
 
-                <strong>
-                  Message Chat
-                </strong>
+            //     <strong>
+            //       Message Chat
+            //     </strong>
 
-                <small>
-                  Let's connect
-                </small>
+            //     <small>
+            //       Let's connect
+            //     </small>
 
-              </span>
+            //   </span>
 
-            </motion.button>
+            // </motion.button>
+            <>
+            </>
           )}
 
         {/* =================================================
